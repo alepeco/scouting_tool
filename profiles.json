@@ -1,0 +1,264 @@
+{
+  "IV Blocker": {
+    "positions": ["CB", "LCB", "RCB"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Defensive duels won, %": { "weight": 3, "direction": "high" },
+      "PAdj Interceptions": { "weight": 3, "direction": "high" },
+      "PAdj Sliding tackles": { "weight": 2, "direction": "high" },
+      "Successful defensive actions per 90": { "weight": 2, "direction": "high" },
+      "Interceptions per 90": { "weight": 1, "direction": "high" },
+      "Fouls per 90": { "weight": 1, "direction": "low" },
+      "Yellow cards": { "weight": 1, "direction": "low" }
+    }
+  },
+
+  "IV Playmaker": {
+    "positions": ["CB", "LCB", "RCB"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Progressive passes per 90": { "weight": 3, "direction": "high" },
+      "Accurate progressive passes, %": { "weight": 2, "direction": "high" },
+      "Passes to final third per 90": { "weight": 2, "direction": "high" },
+      "Accurate passes to final third, %": { "weight": 2, "direction": "high" },
+      "Smart passes per 90": { "weight": 2, "direction": "high" },
+      "Accurate passes, %": { "weight": 1, "direction": "high" },
+      "Defensive duels won, %": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "IV Stabilisator": {
+    "positions": ["CB", "LCB", "RCB"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Accurate passes, %": { "weight": 3, "direction": "high" },
+      "Defensive duels won, %": { "weight": 2, "direction": "high" },
+      "Successful defensive actions per 90": { "weight": 2, "direction": "high" },
+      "PAdj Interceptions": { "weight": 2, "direction": "high" },
+      "Long passes per 90": { "weight": 1, "direction": "high" },
+      "Accurate long passes, %": { "weight": 1, "direction": "high" },
+      "Fouls per 90": { "weight": 1, "direction": "low" }
+    }
+  },
+
+  "AV defensiv": {
+    "positions": ["LB", "RB", "LWB", "RWB"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Defensive duels per 90": { "weight": 2, "direction": "high" },
+      "Defensive duels won, %": { "weight": 3, "direction": "high" },
+      "Successful defensive actions per 90": { "weight": 2, "direction": "high" },
+      "PAdj Interceptions": { "weight": 2, "direction": "high" },
+      "PAdj Sliding tackles": { "weight": 2, "direction": "high" },
+      "Fouls per 90": { "weight": 1, "direction": "low" },
+      "Yellow cards": { "weight": 1, "direction": "low" }
+    }
+  },
+
+  "AV offensiv": {
+    "positions": ["LB", "RB", "LWB", "RWB"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Crosses per 90": { "weight": 2, "direction": "high" },
+      "Accurate crosses, %": { "weight": 2, "direction": "high" },
+      "xA per 90": { "weight": 3, "direction": "high" },
+      "Progressive passes per 90": { "weight": 2, "direction": "high" },
+      "Passes to final third per 90": { "weight": 1, "direction": "high" },
+      "Dribbles per 90": { "weight": 1, "direction": "high" },
+      "Successful dribbles, %": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "AV Schienenspieler": {
+    "positions": ["LWB", "RWB", "LB", "RB"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Crosses per 90": { "weight": 2, "direction": "high" },
+      "Dribbles per 90": { "weight": 2, "direction": "high" },
+      "Successful attacking actions per 90": { "weight": 2, "direction": "high" },
+      "Offensive duels per 90": { "weight": 2, "direction": "high" },
+      "Defensive duels per 90": { "weight": 2, "direction": "high" },
+      "Successful defensive actions per 90": { "weight": 2, "direction": "high" },
+      "Progressive passes per 90": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "AV Playmaker": {
+    "positions": ["LB", "RB", "LWB", "RWB"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Smart passes per 90": { "weight": 3, "direction": "high" },
+      "Accurate smart passes, %": { "weight": 2, "direction": "high" },
+      "xA per 90": { "weight": 3, "direction": "high" },
+      "Progressive passes per 90": { "weight": 2, "direction": "high" },
+      "Accurate progressive passes, %": { "weight": 1, "direction": "high" },
+      "Passes to final third per 90": { "weight": 1, "direction": "high" },
+      "Accurate passes, %": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "ZM Playmaker def.": {
+    "positions": ["DMF", "CMF"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Accurate passes, %": { "weight": 2, "direction": "high" },
+      "Forward passes per 90": { "weight": 2, "direction": "high" },
+      "Accurate forward passes, %": { "weight": 2, "direction": "high" },
+      "Progressive passes per 90": { "weight": 2, "direction": "high" },
+      "PAdj Interceptions": { "weight": 2, "direction": "high" },
+      "Defensive duels won, %": { "weight": 1, "direction": "high" },
+      "Fouls per 90": { "weight": 1, "direction": "low" }
+    }
+  },
+
+  "ZM Stabilisator und Balleroberer": {
+    "positions": ["DMF", "CMF"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "PAdj Interceptions": { "weight": 3, "direction": "high" },
+      "PAdj Sliding tackles": { "weight": 2, "direction": "high" },
+      "Successful defensive actions per 90": { "weight": 2, "direction": "high" },
+      "Defensive duels per 90": { "weight": 2, "direction": "high" },
+      "Defensive duels won, %": { "weight": 2, "direction": "high" },
+      "Interceptions per 90": { "weight": 1, "direction": "high" },
+      "Fouls per 90": { "weight": 1, "direction": "low" }
+    }
+  },
+
+  "ZM Box-to-Box": {
+    "positions": ["CMF", "DMF", "AMF"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Successful attacking actions per 90": { "weight": 2, "direction": "high" },
+      "Successful defensive actions per 90": { "weight": 2, "direction": "high" },
+      "Offensive duels per 90": { "weight": 2, "direction": "high" },
+      "Defensive duels per 90": { "weight": 2, "direction": "high" },
+      "Progressive passes per 90": { "weight": 2, "direction": "high" },
+      "Dribbles per 90": { "weight": 1, "direction": "high" },
+      "PAdj Interceptions": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "ZM Playmaker off.": {
+    "positions": ["AMF", "CMF"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Smart passes per 90": { "weight": 3, "direction": "high" },
+      "Through passes per 90": { "weight": 2, "direction": "high" },
+      "Accurate through passes, %": { "weight": 2, "direction": "high" },
+      "xA per 90": { "weight": 3, "direction": "high" },
+      "Assists per 90": { "weight": 2, "direction": "high" },
+      "Passes to final third per 90": { "weight": 1, "direction": "high" },
+      "Accurate passes to final third, %": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "Fluegel Dribbler": {
+    "positions": ["LW", "RW", "LAMF", "RAMF"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Dribbles per 90": { "weight": 3, "direction": "high" },
+      "Successful dribbles, %": { "weight": 3, "direction": "high" },
+      "Offensive duels per 90": { "weight": 2, "direction": "high" },
+      "Offensive duels won, %": { "weight": 2, "direction": "high" },
+      "Successful attacking actions per 90": { "weight": 2, "direction": "high" },
+      "Touches in box per 90": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "Fluegel Tiefgang": {
+    "positions": ["LW", "RW", "LAMF", "RAMF"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Touches in box per 90": { "weight": 3, "direction": "high" },
+      "Shots per 90": { "weight": 2, "direction": "high" },
+      "xG per 90": { "weight": 3, "direction": "high" },
+      "Goals per 90": { "weight": 2, "direction": "high" },
+      "Offensive duels won, %": { "weight": 1, "direction": "high" },
+      "Dribbles per 90": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "Fluegel Playmaker": {
+    "positions": ["LW", "RW", "LAMF", "RAMF"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "xA per 90": { "weight": 3, "direction": "high" },
+      "Assists per 90": { "weight": 2, "direction": "high" },
+      "Smart passes per 90": { "weight": 2, "direction": "high" },
+      "Accurate smart passes, %": { "weight": 1, "direction": "high" },
+      "Crosses per 90": { "weight": 2, "direction": "high" },
+      "Accurate crosses, %": { "weight": 2, "direction": "high" },
+      "Through passes per 90": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "ST Boxstuermer": {
+    "positions": ["CF", "ST"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Touches in box per 90": { "weight": 3, "direction": "high" },
+      "Shots per 90": { "weight": 2, "direction": "high" },
+      "xG per 90": { "weight": 3, "direction": "high" },
+      "Goals per 90": { "weight": 2, "direction": "high" },
+      "Shots on target, %": { "weight": 1, "direction": "high" },
+      "Goal conversion, %": { "weight": 1, "direction": "high" },
+      "Head goals per 90": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "ST Runner": {
+    "positions": ["CF", "ST"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Non-penalty goals per 90": { "weight": 2, "direction": "high" },
+      "xG per 90": { "weight": 3, "direction": "high" },
+      "Shots per 90": { "weight": 2, "direction": "high" },
+      "Touches in box per 90": { "weight": 2, "direction": "high" },
+      "Offensive duels per 90": { "weight": 1, "direction": "high" },
+      "Offensive duels won, %": { "weight": 1, "direction": "high" },
+      "Dribbles per 90": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "ST 2. Stuermer": {
+    "positions": ["CF", "ST"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "xA per 90": { "weight": 3, "direction": "high" },
+      "Assists per 90": { "weight": 2, "direction": "high" },
+      "Smart passes per 90": { "weight": 2, "direction": "high" },
+      "Through passes per 90": { "weight": 2, "direction": "high" },
+      "Accurate through passes, %": { "weight": 1, "direction": "high" },
+      "Dribbles per 90": { "weight": 1, "direction": "high" },
+      "Goals per 90": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "ST Falsche 9": {
+    "positions": ["CF", "ST", "AMF"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Smart passes per 90": { "weight": 3, "direction": "high" },
+      "Accurate smart passes, %": { "weight": 2, "direction": "high" },
+      "Through passes per 90": { "weight": 2, "direction": "high" },
+      "Accurate through passes, %": { "weight": 2, "direction": "high" },
+      "xA per 90": { "weight": 3, "direction": "high" },
+      "Progressive passes per 90": { "weight": 2, "direction": "high" },
+      "Touches in box per 90": { "weight": 1, "direction": "high" }
+    }
+  },
+
+  "ST Wandspieler": {
+    "positions": ["CF", "ST"],
+    "info_metrics": ["Age", "Minutes played", "Team", "Position"],
+    "key_metrics": {
+      "Offensive duels won, %": { "weight": 3, "direction": "high" },
+      "Offensive duels per 90": { "weight": 2, "direction": "high" },
+      "Head goals per 90": { "weight": 2, "direction": "high" },
+      "Touches in box per 90": { "weight": 2, "direction": "high" },
+      "Assists per 90": { "weight": 1, "direction": "high" },
+      "Fouls per 90": { "weight": 1, "direction": "low" }
+    }
+  }
+}
